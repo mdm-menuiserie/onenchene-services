@@ -1,0 +1,170 @@
+<div class="svc-wrap" aria-label="Services">
+
+  <!-- 1) Menuiserie intérieure -->
+  <a class="svc-card" href="https://sites.google.com/view/onenchene/menuiserie-int%C3%A9rieure">
+    <div class="svc-img" style="background-image:url('https://lh3.googleusercontent.com/sitesv/AAzXCkfUKlJawHXYruEPclN4VMSfEdJ_BNX-hq7ioZXIGUhTWjnjcq-tHwjix62i55ayhpdfzg68iIoThP91a2_7UKsH8rFCZaJ1zax_jg1DNa-gQCofZ6CIL31cZ-BwQCz_Q9JQOZhUwpGaAq2PoU5Er-9TwFkfjpNQwVc8Lhy_ZOl3nDjyhEw9zCXY=w1280');"></div>
+    <div class="svc-overlay"></div>
+    <div class="svc-content">
+      <div class="svc-title">🪚 Menuiserie intérieure</div>
+      <div class="svc-text">Placards, dressings, bibliothèques, rangements sur mesure.</div>
+      <div class="svc-cta">Découvrir ➜</div>
+    </div>
+  </a>
+
+  <!-- 2) Escaliers & garde-corps -->
+  <a class="svc-card" href="https://sites.google.com/view/onenchene/escaliers-et-garde-corps">
+    <div class="svc-img" style="background-image:url('https://lh3.googleusercontent.com/sitesv/AAzXCkd2DrXJRaPLQ4CMvqPZKL-g9Gnbr74r3M4ZylmGq-OuJaL7GIh7KlHFeaYj9_YcgnyrFtm55S67h3EWzXeHdn_p3qffFikyxjFyxh-_NiWVgb6yLNNuznaYpp6W7aTTYfH4sz4PV9G2QCETi5Z7ACDzdL8LTOG9VlO0PkNBSDCindjZEzjoxdhHsO0=w1280');"></div>
+    <div class="svc-overlay"></div>
+    <div class="svc-content">
+      <div class="svc-title">🪜 Escaliers & garde-corps</div>
+      <div class="svc-text">Création ou rénovation d’escaliers en bois massif.</div>
+      <div class="svc-cta">Découvrir ➜</div>
+    </div>
+  </a>
+
+  <!-- 3) Mobilier sur mesure -->
+  <a class="svc-card" href="https://sites.google.com/view/onenchene/mobilier-sur-mesure">
+    <div class="svc-img" style="background-image:url('https://lh3.googleusercontent.com/sitesv/AAzXCkfbCn1j19rKtnqV2F7uAOuzuyB9yUKK4Kq_DW80WzdU7x4sDOOTnEnyX9DaQ-1lpgyZUSmMNLYsums2cCCAlobgHiKeb5TjDmj3ZV3e7h9sr8owtPVhoY9oZb24phKqTpVYb5DTrbNxyIhPcLDKlKVeB20MCCVsVRDY0nSBPvX1HzFUUz2c3ss-gps=w1280');"></div>
+    <div class="svc-overlay"></div>
+    <div class="svc-content">
+      <div class="svc-title">🪑 Mobilier sur mesure</div>
+      <div class="svc-text">Tables, meubles TV, bureaux, aménagements spécifiques.</div>
+      <div class="svc-cta">Découvrir ➜</div>
+    </div>
+  </a>
+
+</div>
+
+<style>
+  /* ✅ Important pour les embeds Google Sites (évite hauteur “bizarre”) */
+  html, body { margin: 0; padding: 0; }
+
+  .svc-wrap{
+    display:flex;
+    gap: 18px;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    align-items: stretch;
+  }
+
+  .svc-card{
+    position: relative;
+    flex: 1 1 0;
+    height: 280px; /* ✅ hauteur fixe desktop */
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #fff;
+    box-shadow: 0 14px 32px rgba(0,0,0,.22);
+    transition: flex 420ms ease, filter 420ms ease;
+    filter: brightness(1);
+  }
+
+  .svc-img{
+    position:absolute; inset:0;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.0);
+    transition: transform 420ms ease;
+  }
+
+  .svc-overlay{
+    position:absolute; inset:0;
+    background: linear-gradient(to top,
+      rgba(0,0,0,.78) 0%,
+      rgba(0,0,0,.38) 45%,
+      rgba(0,0,0,.10) 100%);
+    opacity: .62;
+    transition: opacity 420ms ease;
+  }
+
+  .svc-content{
+    position:absolute; inset:0;
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 14px;
+    gap: 8px;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  }
+
+  .svc-title{
+    font-weight: 750;
+    font-size: 20px;
+    text-shadow: 0 2px 18px rgba(0,0,0,.45);
+  }
+
+  /* ✅ texte stable (2 lignes réservées) */
+  .svc-text{
+    font-size: 14px;
+    line-height: 1.35;
+    opacity: .92;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+
+    min-height: calc(2 * 1.35em);
+    max-width: 44ch;
+  }
+
+  .svc-cta{
+    margin-top: 6px;
+    width: fit-content;
+    padding: 9px 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.16);
+    border: 1px solid rgba(255,255,255,.28);
+    backdrop-filter: blur(6px);
+    font-weight: 650;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 420ms ease, transform 420ms ease, background 240ms ease;
+  }
+
+  /* Hover desktop */
+  .svc-wrap:hover .svc-card{
+    flex: .88;
+    filter: brightness(.68);
+  }
+  .svc-wrap:hover .svc-card:hover{
+    flex: 1.42;
+    filter: brightness(1);
+  }
+  .svc-wrap:hover .svc-card:hover .svc-img{
+    transform: scale(1.06);
+  }
+  .svc-wrap:hover .svc-card:hover .svc-overlay{
+    opacity: .78;
+  }
+  .svc-wrap:hover .svc-card:hover .svc-cta{
+    opacity: 1;
+    transform: translateY(0);
+    background: rgba(255,255,255,.22);
+  }
+
+  /* ✅ Mobile : pile verticale + hauteur garantie du conteneur */
+  @media (max-width: 900px){
+    .svc-wrap{
+      flex-direction: column;
+      padding: 0 12px;
+
+      /* ✅ LE POINT CLÉ : réserve la place pour 3 cartes */
+      min-height: 720px;
+    }
+
+    .svc-card{
+      height: 220px;  /* hauteur carte mobile */
+      flex: none;
+    }
+
+    /* Pas de hover sur mobile, donc CTA visible */
+    .svc-cta{
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .svc-overlay{ opacity: .75; }
+  }
+</style>
